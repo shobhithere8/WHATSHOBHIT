@@ -76,9 +76,10 @@ My personal portfolio website showcasing my skills and projects.
 ---
 ## 🏆 GitHub Achievements
 
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=whatshobhit&theme=tokyonight&no-frame=true&margin-w=8" alt="GitHub Achievements" />
-</p>
+- 💻 Building practical development projects.
+- 🚀 Learning new technologies every day.
+- 📈 Improving my coding skills through consistent practice.
+- 🌟 Focused on creating useful digital experiences.
 ---
 
 ## 🎯 My Mission
