@@ -74,7 +74,6 @@ My personal portfolio website showcasing my skills and projects.
 ![GitHub Streak](https://streak-stats.demolab.com?user=whatshobhit&theme=tokyonight&hide_border=true)
 
 ---
-
 ## 🏆 GitHub Trophies
 
 ![Trophies](https://github-profile-trophy.vercel.app/?username=whatshobhit&theme=tokyonight&no-frame=true&row=1&column=6)
