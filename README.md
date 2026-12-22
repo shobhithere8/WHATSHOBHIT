@@ -2,51 +2,47 @@
 
 ### 💻 Developer | 📈 Digital Marketer | 🚀 Tech Enthusiast
 
-I enjoy building digital experiences, exploring new technologies, and turning creative ideas into real-world projects.
+Welcome to my GitHub! I enjoy learning new technologies, building creative projects, and exploring the digital world.
 
-- 🔭 Currently working on personal development and web projects.
-- 🌱 Learning Web Development, Python and Digital Marketing.
-- 💻 Interested in building useful and creative applications.
-- 🎯 Goal: Become a skilled developer and digital professional.
-- ⚡ Fun fact: I believe consistency makes everything possible.
+- 🔭 Working on personal web development projects.
+- 🌱 Learning Python, JavaScript and Digital Marketing.
+- 💡 Interested in technology, creativity and problem-solving.
+- 🎯 Focused on continuous learning and building real-world projects.
 
 ---
 
 ## 🌐 Connect With Me
 
-<p align="left">
-  <a href="https://github.com/whatshobhit">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-  </a>
-  <a href="https://linkedin.com/in/shobhit-here-642a22306">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
-</p>
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/whatshobhit)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/shobhit-here-642a22306)
 
 ---
 
-## 🛠️ Tech Stack & Skills
+## 🛠️ Tech Stack
 
-### 💻 Programming & Web Development
+### Programming & Development
 
-<p>
-<img src="https://skillicons.dev/icons?i=html,css,js,python,java,cpp"/>
-</p>
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
 
-### 🎨 Tools & Platforms
+### Tools & Platforms
 
-<p>
-<img src="https://skillicons.dev/icons?i=vscode,github,git,canva"/>
-</p>
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Canva](https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=canva&logoColor=white)
 
-### 📈 Other Skills
+### Digital Skills
 
 - Digital Marketing
-- Microsoft Office
-- Microsoft Excel
+- Microsoft Office & Excel
+- Creative Thinking
 - Communication
 - Problem Solving
-- Creative Thinking
 
 ---
 
@@ -54,59 +50,47 @@ I enjoy building digital experiences, exploring new technologies, and turning cr
 
 ### 🧮 Smart Calculator
 
-A calculator project built using HTML, CSS and JavaScript.
+A simple and responsive calculator built using HTML, CSS and JavaScript.
 
-🔗 **Live Demo:** [Open Smart Calculator](https://whatshobhit.github.io/Smart-Calculator/)
-
-🔗 **GitHub:** [View Repository](https://github.com/whatshobhit/Smart-Calculator)
+- [🌐 Live Demo](https://whatshobhit.github.io/Smart-Calculator/)
+- [📂 Source Code](https://github.com/whatshobhit/Smart-Calculator)
 
 ### 🌐 Personal Portfolio
 
-A personal website to showcase my skills, projects and professional journey.
+My personal portfolio website showcasing my skills and projects.
 
-🔗 **GitHub Profile:** [@whatshobhit](https://github.com/whatshobhit)
+- [📂 GitHub Profile](https://github.com/whatshobhit)
 
-*Add your portfolio live link here once deployment is confirmed.*
+*Portfolio Live Demo will be added after deployment verification.*
 
 ---
 
 ## 📊 GitHub Statistics
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=whatshobhit&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="165"/>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=whatshobhit&theme=tokyonight&hide_border=true" height="165"/>
-</p>
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=whatshobhit&show_icons=true&theme=tokyonight&hide_border=true)
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=whatshobhit&layout=compact&theme=tokyonight&hide_border=true"/>
-</p>
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=whatshobhit&layout=compact&theme=tokyonight&hide_border=true)
+
+![GitHub Streak](https://streak-stats.demolab.com?user=whatshobhit&theme=tokyonight&hide_border=true)
 
 ---
 
-## 🏆 My GitHub Journey
+## 🏆 GitHub Trophies
 
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=whatshobhit&theme=tokyonight&no-frame=true&row=1&column=6"/>
-</p>
+![Trophies](https://github-profile-trophy.vercel.app/?username=whatshobhit&theme=tokyonight&no-frame=true&row=1&column=6)
 
 ---
 
 ## 🎯 My Mission
 
-> Keep learning. Keep building. Keep growing.
+> Keep Learning. Keep Building. Keep Growing.
 
-I believe every great developer starts with curiosity, practice and consistency.
-
-I'm always looking forward to learning something new and building something meaningful.
+I believe consistency, curiosity and practical experience are the keys to becoming better every day.
 
 ---
 
-<p align="center">
-  <b>Thanks for visiting my profile! ❤️</b>
-  <br/>
-  ⭐ If you like my work, consider starring my repositories!
-</p>
+### ⭐ Thanks for Visiting My Profile!
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=whatshobhit&label=Profile%20Views&color=blueviolet&style=flat" />
-</p>
+If you like my projects, feel free to explore my repositories and share your feedback.
+
+![Profile Views](https://komarev.com/ghpvc/?username=whatshobhit&label=Profile%20Views&color=blueviolet&style=flat)
